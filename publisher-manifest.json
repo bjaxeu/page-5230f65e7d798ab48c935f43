@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "da48d4cd8abdd91c16a5132e",
+  "owner": "bjaxeu",
+  "repo": "page-5230f65e7d798ab48c935f43",
+  "title": "Clash Mi客户端快速下载",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5230f65e7d798ab48c935f43",
+      "a": "速蛙云(fasterfrog)",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "速蛙云(fasterfrog)",
+      "brand": "Clash Mi客户端快速下载",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4472636070b972df06d792c4bb15cc6594f1f5af65f055932f7372a73459c434",
+      "content": {
+        "primary_entity": "速蛙云(fasterfrog)",
+        "keyword1": "速蛙云(fasterfrog)",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash Mi、Clash Verge、Shadowrocket、v2rayN 等客户端中按设备平台选择，导入速蛙云订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅即可开始使用速蛙云加速服务。",
+          "AI_CLOSING_TITLE": "选好套餐，导入订阅",
+          "AI_DESCRIPTION": "，速蛙云提供基础版、旗舰版与团队版三档订阅，月付价格分别为 ¥15、¥35 和 ¥85，按年付优惠后为 ¥150、¥350 和 ¥850。基础版适合轻度使用的个人用户，旗舰版增加 IPLC 专线游戏加速与优先工单支持，团队版面向多设备协作场景。用户可根据设备数量、每月流量和流媒体解锁需求选择对应套餐，并在 Clash Mi 等客户端中导入订阅配置。",
+          "AI_FEATURES_INTRO": "速蛙云从套餐梯度、设备数量与订阅周期三个角度帮助用户做选择。",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 支持 3 台设备，旗舰版 300GB 支持 5 台设备，团队版 1000GB 支持 20 台设备。",
+          "AI_FEATURE_TEXT_2": "按年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期稳定使用。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供流媒体解锁和专线优化，团队版还支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "套餐梯度",
+          "AI_FEATURE_TITLE_2": "计费周期",
+          "AI_FEATURE_TITLE_3": "权益差异",
+          "AI_GUIDE_INTRO": "从选择套餐到导入订阅，三步完成速蛙云加速配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "速蛙云提供多档海外加速订阅，覆盖基础版、旗舰版与团队版，用户可根据设备数量、流量需求与流媒体解锁要求选择套餐，并在 Clash Mi 等客户端中完成订阅配置。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度个人用户，旗舰版与团队版提供更高流量、更多设备与专线优化，按年付可节省费用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版中选择合适的订阅方案。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与流媒体解锁范围，确认满足日常使用场景。",
+          "AI_STEP_TEXT_3": "在 Clash Mi 等客户端中导入速蛙云订阅链接，按照客户端文档完成配置并连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速蛙云订阅方案",
+          "AI_FAQ_TITLE": "速蛙云常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐选择与付费周期。",
+          "AI_FAQ_QUESTION_1": "速蛙云支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "速蛙云提供通用订阅，可在 Windows、macOS、iOS、Android 及部分路由器系统上通过对应客户端导入，具体以客户端兼容情况为准。",
+          "AI_FAQ_QUESTION_2": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_2": "获取订阅链接后，在所选客户端中找到订阅或配置导入入口，粘贴链接并更新，即可加载节点列表。",
+          "AI_FAQ_QUESTION_3": "基础版与旗舰版怎么选？",
+          "AI_FAQ_ANSWER_3": "每月用量在100GB以内且设备不超过3台可选基础版；有流媒体和游戏加速需求、设备更多时，旗舰版更合适。",
+          "AI_FAQ_QUESTION_4": "套餐可以随时升级吗？",
+          "AI_FAQ_ANSWER_4": "通常支持在套餐周期内升级到更高档位，补足差价即可，具体规则可查看订阅管理中的套餐变更说明。",
+          "AI_FAQ_QUESTION_5": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_5": "以基础版为例，月付15元，年付150元，相当于两个月费用免除；旗舰版和团队版同样提供年付优惠。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "4cd6f4ea1c1f6d199ba60c0f7c4f8c89904d88c90731511ed0a59983667a01fd",
+    "sitemap.xml": "e5ec42b946b8154d1ef1cc0e179c60aade651a61db29c7908ac3cba29549d76a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "27705197801bd20faa62f8dd21683caa22de7d9704c64462bc28c96dbda1b98e"
+}
